@@ -12,7 +12,7 @@ export default function Header() {
           <img src="/logo.jpg" alt="Gyefam logo" className="h-12 w-12 object-contain" />
           <div>
             <h1 className="text-2xl font-extrabold text-gyefam">GYEFAM</h1>
-            <p className="text-sm text-gray-600">Farmers' Hope</p>
+            <p className="text-sm text-gray-600">Farmers&#39; Hope</p>
           </div>
         </Link>
 
