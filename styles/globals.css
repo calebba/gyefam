@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --gyefam-green: #1f7a2e;
+  --gyefam-green-light: #84c24a;
+  --gyefam-green-dark: #0f5a1f;
+  --gyefam-gold: #caa241;
+}
+
+body {
+  @apply bg-amber-50 text-gray-800 antialiased;
+}
+
+.site-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+.btn-primary {
+  background: linear-gradient(90deg,var(--gyefam-green),var(--gyefam-green-light));
+  color: white;
+}
